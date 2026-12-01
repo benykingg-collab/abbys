@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:26:53.024821+00:00",
+  "updatedAt": "2026-12-01T16:50:12.752836+00:00",
   "db": {
     "יסודות המימון א": {
       "chambers": [
@@ -145,10 +145,10 @@
           "displayName": "כרונוס",
           "academicTitle": "ערך הזמן של הכסף: PV, FV ו-PMT",
           "role": "Main DPS",
-          "level": 10,
+          "level": 7,
           "talentLevels": [
-            10,
-            10,
+            6,
+            4,
             10
           ],
           "talents": [
@@ -192,11 +192,11 @@
           "displayName": "פישר",
           "academicTitle": "ריבית תקופתית, אפקטיבית ומשוואת פישר",
           "role": "Support",
-          "level": 10,
+          "level": 4,
           "talentLevels": [
-            10,
-            10,
-            10
+            4,
+            5,
+            4
           ],
           "talents": [
             "ריבית תקופתית",
@@ -239,11 +239,11 @@
           "displayName": "שפיצר",
           "academicTitle": "הלוואות ולוחות סילוקין — שפיצר וקרן שווה",
           "role": "Sub-DPS",
-          "level": 10,
+          "level": 1,
           "talentLevels": [
-            10,
-            10,
-            10
+            1,
+            1,
+            1
           ],
           "talents": [
             "לוח קרן שווה",
@@ -277,11 +277,11 @@
           "displayName": "בונד",
           "academicTitle": "תמחור אג״ח, קופונים ותשואה לפדיון YTM",
           "role": "Sub-DPS",
-          "level": 10,
+          "level": 1,
           "talentLevels": [
-            10,
-            10,
-            10
+            1,
+            1,
+            1
           ],
           "talents": [
             "תמחור קופונים",
@@ -315,11 +315,11 @@
           "displayName": "אורקל",
           "academicTitle": "כדאיות השקעות: NPV, IRR ומדד PI",
           "role": "Main DPS",
-          "level": 10,
+          "level": 1,
           "talentLevels": [
-            10,
-            10,
-            10
+            1,
+            1,
+            1
           ],
           "talents": [
             "מדד NPV",
@@ -353,11 +353,11 @@
           "displayName": "טקס-שילד",
           "academicTitle": "תזרים מזומנים הפרשי, פחת ומגן מס",
           "role": "Support",
-          "level": 10,
+          "level": 1,
           "talentLevels": [
-            10,
-            10,
-            10
+            1,
+            1,
+            1
           ],
           "talents": [
             "תזרים הפרשי",
@@ -391,11 +391,11 @@
           "displayName": "גורדון",
           "academicTitle": "הערכת שווי מניות: מודל גורדון DDM ו-DCF",
           "role": "Main DPS",
-          "level": 10,
+          "level": 1,
           "talentLevels": [
-            10,
-            10,
-            10
+            1,
+            1,
+            1
           ],
           "talents": [
             "מודל DDM בסיסי",
@@ -429,10 +429,10 @@
           "displayName": "פיננסור",
           "academicTitle": "חישובי מחשבון פיננסי TVM ובקרת סבירות",
           "role": "Support",
-          "level": 10,
+          "level": 4,
           "talentLevels": [
-            10,
-            10
+            8,
+            1
           ],
           "talents": [
             "מחשבון פיננסי (TVM)",
@@ -637,11 +637,11 @@
           "displayName": "דומיין",
           "academicTitle": "תחום הגדרה ואסימפטוטות",
           "role": "Support",
-          "level": 17,
+          "level": 5,
           "talentLevels": [
-            20,
-            10,
-            20
+            8,
+            1,
+            7
           ],
           "talents": [
             "תחום הגדרה רציונלי",
@@ -694,10 +694,10 @@
           "displayName": "עוגן",
           "academicTitle": "נקודות חיתוך עם הצירים",
           "role": "Sub-DPS",
-          "level": 10,
+          "level": 8,
           "talentLevels": [
-            10,
-            10
+            8,
+            8
           ],
           "talents": [
             "חיתוך עם ציר y",
@@ -811,11 +811,11 @@
           "displayName": "מראה",
           "academicTitle": "טרנספורמציות גרפיות וערך מוחלט",
           "role": "Support",
-          "level": 13,
+          "level": 3,
           "talentLevels": [
-            20,
-            10,
-            10
+            6,
+            1,
+            1
           ],
           "talents": [
             "ערך מוחלט חיצוני",
@@ -868,11 +868,11 @@
           "displayName": "סיגמא",
           "academicTitle": "סדרות — חשבונית, הנדסית וסכום אינסופי",
           "role": "Main DPS",
-          "level": 10,
+          "level": 1,
           "talentLevels": [
-            10,
-            10,
-            10
+            1,
+            1,
+            1
           ],
           "talents": [
             "סדרה חשבונית",
@@ -925,11 +925,11 @@
           "displayName": "אוריון",
           "academicTitle": "טריגונומטריה במישור — סינוסים, קוסינוסים וזהויות",
           "role": "Sub-DPS",
-          "level": 10,
+          "level": 1,
           "talentLevels": [
-            10,
-            10,
-            10
+            1,
+            1,
+            1
           ],
           "talents": [
             "משפט הסינוסים",
@@ -982,11 +982,11 @@
           "displayName": "אוקלידס",
           "academicTitle": "גיאומטריה אוקלידית — דמיון, מעגל ומרובעים",
           "role": "Support",
-          "level": 10,
+          "level": 1,
           "talentLevels": [
-            10,
-            10,
-            10
+            1,
+            1,
+            1
           ],
           "talents": [
             "דמיון ופרופורציה",
@@ -1039,11 +1039,11 @@
           "displayName": "פורטונה",
           "academicTitle": "הסתברות, דיאגרמת עץ והתפלגות בינומית",
           "role": "Sub-DPS",
-          "level": 10,
+          "level": 1,
           "talentLevels": [
-            10,
-            10,
-            10
+            1,
+            1,
+            1
           ],
           "talents": [
             "דיאגרמת עץ",
