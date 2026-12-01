@@ -1,0 +1,36 @@
+name: Sync Abyss Live Data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch live sheet data & build data/abyss.json
+        env:
+          SHEET_ID: ${{ secrets.SHEET_ID }}
+        run: python scripts/build_abyss_json.py
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/abyss.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(abyss): sync live spreadsheet data"
+            git push
+          fi
