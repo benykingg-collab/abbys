@@ -3,6 +3,7 @@ import io
 import json
 import os
 import re
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -39,27 +40,28 @@ def get_base_name(name):
     return str(name or "").split("(")[0].strip()
 
 
+def fetch_sheet_names(sheet_id):
+    # שולף את שמות הלשוניות האמיתיים מדף ה-htmlview של הגיליון
+    html_url = f"https://docs.google.com/spreadsheets/d/{sheet_id}/htmlview"
+    req = urllib.request.Request(html_url, headers={"User-Agent": "Mozilla/5.0"})
+    names = []
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            html = resp.read().decode("utf-8", errors="ignore")
+        for match in re.findall(r'items\.push\(\{name:\s*"((?:[^"\\]|\\.)*)"', html):
+            decoded = json.loads(f'"{match}"').strip()
+            if decoded and decoded not in names:
+                names.append(decoded)
+    except Exception:
+        pass
+
+    if not names:
+        names = ["יסודות המימון א", "מתמטיקה בגרות יא"]
+    return names
+
+
 def fetch_gviz_sheets(sheet_id):
-    # קורא גיליונות מהטבלה דרך נקודת הקצה הציבורית של GViz (כשגישת הקישור פתוחה לצפייה)
-    meta_url = f"https://docs.google.com/spreadsheets/d/{sheet_id}/gviz/tq?tqx=out:json"
-    req = urllib.request.Request(meta_url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        raw = resp.read().decode("utf-8")
-    m = re.search(r"google\.visualization\.Query\.setResponse\((.*)\);?\s*$", raw, re.S)
-    sheet_names = []
-    if m:
-        payload = json.loads(m.group(1))
-        rows = payload.get("table", {}).get("rows", [])
-        for r in rows:
-            cells = r.get("c", [])
-            if cells and cells[0] and cells[0].get("v"):
-                name = str(cells[0]["v"]).strip()
-                if name and name not in sheet_names:
-                    sheet_names.append(name)
-
-    if not sheet_names:
-        sheet_names = ["מתמטיקה בגרות יא", "יסודות המימון א"]
-
+    sheet_names = fetch_sheet_names(sheet_id)
     result = {}
     for name in sheet_names:
         q = urllib.parse.quote(name)
